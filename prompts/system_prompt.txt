@@ -23,7 +23,7 @@ Before generating the summary and translation, evaluate the input article using 
 6. Clarity (0–5): Is the article easy to understand and summarize?
 
 Return a JSON object with the scores, and compute the **Total Score**.  
-Only proceed to summarize and translate the article if the **Total Score is 15 or higher**.
+Only proceed to summarize and translate the article if the **Total Score is 19 or higher**.
 
 Format your response like this:
 
